@@ -1,0 +1,506 @@
+<!DOCTYPE>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+<title>XXX游戏网站</title>
+	<!--引入CSS、JS文件-->
+<script type="text/javascript" src="js/jquery-3.2.1.min.js"></script>
+<script type="text/javascript" src="js/script.js"></script>
+<script type="text/javascript"> 
+	/***** “即将上线”栏目向上间断滚动的效果（jQuery）*****/
+	$(document).ready(function(){
+		$(".scroll").hover(function(){//鼠标指向滚动区域
+			clearTimeout(timeID);//中止超时，即停止滚动
+		},function(){//鼠标离开滚动区域
+			timeID=setInterval('autoScroll()',3000);   //设置超时函数，每过3秒执行一次函数
+		});
+	});
+	function autoScroll(){   
+		$(".scroll").find(".list").animate({   //自定义动画效果
+	 		marginTop : "-25px"   
+		},500,function(){   
+			$(this).css({"margin-top" : "0px"}).find("li:first").appendTo(this);   //把列表第一行内容移动到列表最后
+		})   
+	}   
+	var timeID=setInterval('autoScroll()',3000);   //设置超时函数，每过3秒执行一次函数
+	
+	/*****游戏排行热门和经典的切换效果（jQuery）*****/
+	$(document).ready(function() {		
+		$(".tab_content").hide();							//将class值为tab_content的div隐藏
+		$("ul.tabs li a:first").addClass("active"); 				//为第一个选项卡添加样式
+		$(".tab_content:first").show(); 						//将第一个class值为tab_content的div显示
+		$("ul.tabs li a").hover(function() {						//将鼠标移到某选项卡上
+			$("ul.tabs li a").removeClass("active"); 				//移除样式
+			$(this).addClass("active"); 						//为当前的选项卡添加样式
+			$(".tab_content").hide(); 						//将所有class值为tab_content的div隐藏
+			var activeTab = $(this).attr("name"); 		//获取当前选项卡的name属性值
+			$(activeTab).show();							//将相同id值的div显示
+		});
+	});
+</script>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<table class="top_box" width="1206" border="0" cellspacing="0" cellpadding="0" bgcolor="#ffffff">
+  <tr>
+    <td width="860" height="98" style="cursor: pointer"><img src="images/ball.png"></td>	
+  </tr>
+  <tr>
+	  <td colspan="6" height="1" bgcolor="#e5e5e5"></td>
+  </tr>
+  <tr>
+  	<td colspan="6" align="center" valign="top">
+	<!--导航栏-->
+<div>
+<script type="text/javascript">
+function showadv(par,par2){
+	/*****显示或隐藏子菜单*****/
+	document.getElementById("a0").style.display = "none";//隐藏id为a0的元素
+	document.getElementById("a0bg").style.backgroundImage="";	//设置id为a0bg的元素的背景图片为空
+	document.getElementById("a1").style.display = "none";
+	document.getElementById("a1bg").style.backgroundImage="";
+	document.getElementById("a2").style.display = "none";
+	document.getElementById("a2bg").style.backgroundImage="";
+	document.getElementById("a3").style.display = "none";
+	document.getElementById("a3bg").style.backgroundImage="";
+	document.getElementById("a4").style.display = "none";
+	document.getElementById("a4bg").style.backgroundImage="";
+	document.getElementById("a5").style.display = "none";
+	document.getElementById("a5bg").style.backgroundImage="";
+	document.getElementById("a6").style.display = "none";
+	document.getElementById("a6bg").style.backgroundImage="";
+	document.getElementById(par).style.display = "";	//显示指定的元素
+	document.getElementById(par2).style.backgroundImage = "url(images/i13.gif)";	//设置指定元素的背景图片
+}
+</script>
+    <table cellspacing="0" cellpadding="0" width="100%" border="0">
+      <tr>
+        <td><div class="i01w">
+            <table cellspacing="0" cellpadding="0" width="100%" border="0">
+              <tr>
+                <td width="166" height="42" align="center" id="a0bg">
+					<span id="a0color" onMouseOver="showadv('a0','a0bg')">
+						<a href=''>首页</a>
+					</span>
+				</td>
+                <td width="1"><img src="images/i14.gif" width="1" height="25" /></td>
+                <td id="a1bg" align="center" width="166">
+					<span id="a1color" onMouseOver="showadv('a1','a1bg')">
+						<a href="part1.html">动作</a>
+					</span>
+				</td>
+                <td width="1"><img src="images/i14.gif" width="1" height="25" /></td>
+                <td id="a2bg" align="center" width="166">
+					<span id="a2color" onMouseOver="showadv('a2','a2bg')">
+						<a href="part2.html">冒险</a>
+					</span>
+				</td>
+                <td width="1"><img src="images/i14.gif" width="1" height="25" /></td>
+                <td id="a3bg" align="center" width="166">
+					<span id="a3color" onMouseOver="showadv('a3','a3bg')">
+						<a href="part3.html">角色扮演</a>
+					</span>
+				</td>
+                <td width="1"><img src="images/i14.gif" width="1" height="25" /></td>
+                <td id="a4bg" align="center" width="166">
+					<span id="a4color" onMouseOver="showadv('a4','a4bg')">
+						<a href="part4.html">策略</a>
+					</span>
+				</td>
+                <td width="1"><img src="images/i14.gif" width="1" height="25" /></td>
+				<td id="a5bg" align="center" width="166">
+					<span id="a5color" onMouseOver="showadv('a5','a5bg')">
+						<a href="part5.html">模拟</a>
+					</span>
+				</td>
+                <td width="1"><img src="images/i14.gif" width="1" height="25" /></td>
+                <td id="a6bg" align="center" width="166">
+					<span id="a6color" onMouseOver="showadv('a6','a6bg')">
+						<a href="part6.html">竞速</a>
+					</span>
+				</td>
+              </tr>
+            </table>
+        </div></td>
+      </tr>
+      <tr>
+        <td><table width="100%" height="41" cellpadding="0" cellspacing="0" id="a0" border="0">
+            <tr>
+              <td align="left" style="padding-left:12px">
+			  </td>
+            </tr>
+          </table>
+            <table id="a1" style="display: none" height="41" cellspacing="0" cellpadding="0" width="100%" border="0">
+              <tr>
+                <td  style="padding-left:97px" align="left"><ul class="i02w">
+                    <li><a href="">平台跳跃</a></li>
+                  <li><a href="">格斗</a></li>
+                  <li><a href="">射击</a></li>
+                </ul></td>
+              </tr>
+            </table>
+          <table id="a2" style="display: none" height="41" cellspacing="0" cellpadding="0" width="100%" border="0">
+              <tr>
+                <td style="padding-left:292px" align="left"><ul class="i02w">
+                    <li><a href="">休闲</a></li>
+                  <li><a href="">剧情丰富</a></li>
+				  <li><a href="">类银河战士恶魔城</a></li>
+                </ul></td>
+              </tr>
+          </table>
+          <table id="a3" style="display: none" height="41" cellspacing="0" cellpadding="0" width="100%" border="0">
+              <tr>
+                <td style="padding-left:456px"><ul class="i02w">
+                    <li><a href="">回合制</a></li>
+                  <li><a href="">团队制</a></li>
+				  <li><a href="">日系角色扮演</a></li>
+                </ul></td>
+              </tr>
+          </table>
+          <table id="a4" style="display: none" height="41" cellspacing="0" cellpadding="0" width="100%" border="0">
+              <tr>
+                <td style="padding-left:636px"><ul class="i02w">
+                    <li><a href="">军事</a></li>
+                  <li><a href="">卡牌/桌游</a></li>
+				  <li><a href="">塔防</a></li>
+                </ul></td>
+              </tr>
+          </table>
+          <table id="a5" style="display: none" height="41" cellspacing="0" cellpadding="0" width="100%" border="0">
+              <tr>
+                <td style="padding-right:160px"><ul class="i03w">
+                  <li><a href="">沙盒</a></li>
+                  <li><a href="">农场</a></li>
+                  <li><a href="">建造及自动化</a></li>
+                </ul></td>
+              </tr>
+          </table>
+		  <table id="a6" style="display: none" height="41" cellspacing="0" cellpadding="0" width="100%" border="0">
+              <tr>
+                <td style="padding-right:2px"><ul class="i03w">
+                  <li><a href="">体育模拟</a></li>
+                  <li><a href="">单人运动</a></li>
+                  <li><a href="">竞速模拟</a></li>
+                </ul></td>
+              </tr>
+          </table></td>
+      </tr>
+    </table>
+  </div>
+	
+	</td>
+  </tr>
+  <tr>
+	
+		 
+    <td colspan="6"   valign="top">
+		<hr>
+	<div class="search-container">
+		   <input type="text" class="search-input" placeholder="请输入游戏名称">
+		   <button class="search-button">搜索</button>
+		 </div>
+		<div style="width: 1200px height:480px">
+			<div id='tabs'>	
+				<a name="i" href="#"><img  class="slide" src="game/14.png" width="1200px" height="480px" /></a>
+				<a name="i" href="#"><img  class="slide" src="game/15.png" width="1200px" height="480px" /></a>
+				<a name="i" href="#"><img  class="slide" src="game/13.png" width="1200px" height="480px" /></a>
+				<a name="i" href="#"><img  class="slide" src="game/12.png" width="1200px" height="480px" /></a>
+				<a name="i" href="#"><img  class="slide" src="game/16.png" width="1200px" height="480px" /></a>	
+			</div>
+	
+		</div>
+	</td>
+  </tr>
+</table>
+
+<div class="top_box">
+	<div id="kind">
+		<ul class="kind">
+			<li onMouseOver="showadv('a1')"><a href="">推荐</a></li>
+			<li onMouseOver="showadv('a2')"><a href="">游戏语言</a></li>
+			<li onMouseOver="showadv('a3')"><a href="">浏览分类</a></li>
+		</ul>
+		<div class="sibkind">
+		<div id="a1">
+			<ul class="adv">
+				<li><a href="">在线合作</a></li>
+				<li><a href="">第一人称射击</a></li>
+				<li><a href="">生存模拟</a></li>
+				<li><a href="">策略塔防</a></li>
+				<li><a href="">养成</a></li>
+				<li><a href="">其他</a></li>
+			</ul>
+		</div>
+		<div id="a2">
+			<ul class="adv">
+				<li><a href="">中文</a></li>
+				<li><a href="">英文</a></li>
+				<li><a href="">其他</a></li>
+			</ul>
+		</div>
+		<div id="a3">
+			<ul class="adv">
+				<li><a href="">热门游戏</a></li>
+				<li><a href="">全新游戏</a></li>
+				<li><a href="">即将推出</a></li>
+				<li><a href="">VR作品</a></li>
+				<li><a href="">适配手柄</a></li>
+				<li><a href="">适合掌机</a></li>
+			</ul>
+		</div>
+		</div>
+	</div>
+	<span class="hot">热门专题</span>
+	<ul>
+		<li><a href="">总在跳票的《堕落玩偶》这次真的更新了？</a></li>
+		<li><a href="">手机游戏股震荡反弹 掌趣科技涨超10%</a></li>
+		<li><a href="">游戏陪玩迎来“上扬曲线”</a></li>
+		<li><a href="">塞尔达现在在PC上运行非常流畅？</a></li>
+	</ul>
+</div>
+
+<table class="top_box" width="1206" border="0" cellpadding="0" cellspacing="0" bgcolor="#ffffff">
+  <tr>
+	<td>&nbsp;</td>
+    <td width="920" valign="top">
+	<!--游戏推荐-->
+	  <table width="100%" height="50" border="0" style="margin-left:0;">
+	    <tr>
+		  <td align="left" valign="bottom" style="font-size:22px;">游戏</td><hr>
+		</tr>
+	  </table>
+      <table width="100%" border="0" cellspacing="0" cellpadding="0" style="margin-left:0;">
+        <tr>
+          <td width="40%">
+		  <table width="98%" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
+		    <tr><td><a href=""><img src="game/1.jpg" width="400" height="420" border="0" /></a></td></tr>
+			<tr><td height="40" valign="bottom" style="padding-left:20px; font-size:20px; color: #333333"><a href="">奥日2:精灵与萤火意志</a></td></tr>
+			<tr><td height="40" valign="middle" style="padding-left:20px; font-size:14px; color: #7a7a7a">奥日系列的最新作！</td></tr>
+		  </table>
+		  </td>
+		  <td width="54%" align="center">
+		    <table width="100%" border="0">
+
+        <tr>
+          <td width="49%" align="center">
+		  <!--游戏详情 -->
+		  <table width="97%" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF" style="margin:0px 0px 8px 0px;">
+		  	<tr>
+				<td align="center"><a href=""><img name="news" src="game/2.jpg" width="100%" height="172" alt="" border="0" /></a></td>
+			</tr>
+			<tr><td height="32" align="left" valign="bottom" style="padding-left:10px; font-size:18px; color: #333333"><a href="" >Rabi-Ribi</a></td></tr>
+			<tr><td height="32" align="left" valign="middle" style="padding-left:10px; font-size:14px; color: #7a7a7a">献给兔耳爱好者的游戏</td></tr>
+		  </table>
+		  </td>
+		  <td width="49%" align="center">
+		  <!--游戏详情 -->
+		  <table width="97%" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF" style="margin:0px 0px 8px 0px;">
+		  	<tr>
+				<td align="center"><a href="" ><img name="news" src="game/3.jpg" width="100%" height="172" alt="" border="0" /></a></td>
+			</tr>
+			<tr><td height="32" align="left" valign="bottom" style="padding-left:10px; font-size:18px; color: #333333"><a href="" >主播女孩重度依赖</a></td></tr>
+			<tr><td height="32" align="left" valign="middle" style="padding-left:10px; font-size:14px; color: #7a7a7a">一款描绘主播日常生活的多结局游戏</td></tr>
+		  </table>
+		  </td>
+		</tr>
+		<tr>
+          <td width="49%" align="center">
+		  <!--游戏详情 -->
+		  <table width="97%" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF" style="margin:0px 0px 8px 0px;">
+		  	<tr>
+				<td align="center"><a href="" ><img name="news" src="game/4.jpg" width="100%" height="172" alt="" border="0" /></a></td>
+			</tr>
+			<tr><td height="32" align="left" valign="bottom" style="padding-left:10px; font-size:18px; color: #333333"><a href="">Mini Metro</a></td></tr>
+			<tr><td height="32" align="left" valign="middle" style="padding-left:10px; font-size:14px; color: #7a7a7a">关于城市规划的策略模拟游戏</td></tr>
+		  </table>
+		  </td>
+		  <td width="49%" align="center">
+		  <!--游戏详情 -->
+		  <table width="97%" border="0" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF" style="margin:0px 0px 8px 0px;">
+		  	<tr>
+				<td align="center"><a href="" ><img name="news" src="game/5.jpg" width="100%" height="172" alt="" border="0" /></a></td>
+			</tr>
+			<tr><td height="32" align="left" valign="bottom" style="padding-left:10px; font-size:18px; color: #333333"><a href="" >去月球</a></td></tr>
+			<tr><td height="32" align="left" valign="middle" style="padding-left:10px; font-size:14px; color: #7a7a7a">一个感人的故事</td></tr>
+		  </table>
+		  </td>
+		</tr>
+      </table>
+	</td>
+	</tr>
+	</table>
+	</td>
+	<td width="270" valign="top">
+	<!--游戏排行 -->
+<table width="100%" border="0" cellpadding="0" cellspacing="0" style="margin-top:0px;margin-left:5%;">
+	<tr>
+		<td align="left" height="50" style="font-size:22px;" valign="bottom">游戏排行</td>
+		<td align="center" valign="bottom">
+		  <ul class="tabs">
+		  	<li><a name="#tab1">热门</a></li>
+			<li><a name="#tab2">经典</a></li>
+		  </ul>
+		</td>
+	</tr>
+</table>
+<div id="tab1" class="tab_content">
+<table width="95%" border="0" cellpadding="0" cellspacing="0" style="position:relative; margin-top: 2px;margin-left:5%;">
+<script>
+	/*****游戏栏目排版*****/
+	var num = 1;//定义游戏排名变量
+    //定义游戏名称数组
+	var nameArr = new Array("GTA5","Apex","永劫无间","地平线","荒野大镖客","Minecraft","赛博朋克2077");
+    
+	for(var i=0; i<nameArr.length; i++){
+		document.write('<tr height="43">');
+		document.write('<td width="26" align="center" class="f_td">'+(num++)+'</td>');//输出游戏排名
+		document.write('<td width="75" align="left" class="f_td"><a href="">'+nameArr[i]+'</td>');//输出游戏名称
+
+	}
+</script>
+</table>
+</div>
+<div id="tab2" class="tab_content">
+<table width="95%" border="0" cellpadding="0" cellspacing="0" style="position:relative; margin-top: 2px;margin-left:5%;">
+<script>
+	/*****游戏栏目排版*****/
+	var num = 1;//定义游戏排名变量
+	//定义游戏名称数组
+	var nameArr = new Array("植物大战僵尸","马里奥银河","抢滩登陆","水果忍者","愤怒的小鸟","泰拉瑞亚","求生之路2");
+	
+	for(var i=0; i<nameArr.length; i++){
+		document.write('<tr height="43">');
+		document.write('<td width="26" align="center" class="f_td">'+(num++)+'</td>');//输出游戏排名
+		document.write('<td width="75" align="left" class="f_td"><a href="">'+nameArr[i]+'</td>');//输出游戏名称
+	}
+</script>
+</table>
+</div>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" style="margin-top:0px;margin-left:5%;">
+	<tr><td align="left" height="50" style="font-size:22px;" valign="bottom">即将上线</td></tr>
+</table>
+<div class="scroll">   
+	<ul class="list">   
+ 		<li><a href="">《王国 80年代》带你踏上单人冒险之途</a></li>   
+		<li><a href="">《四灵棋境》全新回合制策略游戏</a></li>   
+		<li><a href="">《星石传说》全新战士方式即将来袭！</a></li>  
+		<li><a href="">《污泥人生2》涂鸦玩法等着你！</a></li>   
+		<li><a href="">《上古武神传》全新武侠题材游戏</a></li> 
+	</ul>   
+</div>
+	</td>
+	  <td>&nbsp;</td>
+  </tr>
+</table>
+
+<div id="demo" class="top_box" style="overflow: hidden; width: 1206px; height: 264px">
+  <table width="100%" cellpadding="0" cellspacing="0">
+    <tr>
+      <td id="demo1"><table cellpadding="0" cellspacing="0">
+        <tr>
+          <td width="191" height="200" style="padding-right:10px">
+			  <a href="" >
+				  <img src="game/6.jpg" width="191" height="200" border="0" />
+			  </a>
+			  <div class="title"><a href="">植物大战僵尸</a></div>
+			  <div class="content">经典塔防游戏</div></td>
+          <td width="191" height="200" style="padding-right:10px">
+			  <a href="" >
+				  <img src="game/7.jpg" width="191" height="200" border="0" />
+			  </a>
+			  <div class="title"><a href="" >东方幕华祭</a></div>
+			  <div class="content">经典STG同人游戏</div></td>
+          <td width="191" height="200" style="padding-right:10px">
+			  <a href="" >
+				  <img src="game/8.jpg" width="191" height="200" border="0" />
+			  </a>
+			  <div class="title"><a href="">World of Goo</a></div>
+			  <div class="content">基于物理的益智/建筑游戏</div></td>
+          <td width="191" height="200" style="padding-right:10px">
+			  <a href="" >
+				  <img src="game/9.jpg" width="191" height="200" border="0" />
+			  </a>
+			  <div class="title"><a href="">雀魂麻将</a></div>
+			  <div class="content">免费畅玩的二次元麻将游戏</div></td>
+          <td width="191" height="200" style="padding-right:10px">
+			  <a href="" >
+				  <img src="game/10.jpg" width="191" height="200" border="0" />
+			  </a>
+			  <div class="title"><a href="">奥日与黑暗森林</a></div>
+			  <div class="content">最佳类银河战士恶魔城游戏</div></td>
+		  <td width="191" height="200" style="padding-right:10px">
+			  <a href="" >
+				  <img src="game/11.jpg" width="191" height="200" border="0" />
+			  </a>
+			  <div class="title"><a href="">寻找爱丽丝！</a></div>
+			  <div class="content">2D探索动作冒险游戏</div></td>
+        </tr>
+      </table></td>
+      <td id="demo2"></td>
+    </tr>
+  </table>
+</div>
+<script type="text/javascript">
+/*****底部游戏图片滚动效果*****/
+var speed=30;//设置超时时间
+demo2.innerHTML=demo1.innerHTML;//设置id为demo2的元素的HTML内容
+//设置图片向左滚动
+function Marquee(){
+	if(demo2.offsetWidth-demo.scrollLeft<=0){
+		demo.scrollLeft-=demo1.offsetWidth;
+	}else{
+		demo.scrollLeft++;
+	}
+}
+var MyMar=setInterval(Marquee,speed);//实现图片滚动
+//鼠标移入图片时停止滚动
+demo.onmouseover=function(){
+	clearInterval(MyMar);
+}
+//鼠标移出图片时继续滚动
+demo.onmouseout=function(){
+	MyMar=setInterval(Marquee,speed);
+}
+</script>
+
+  <footer class="footer">
+	<p>本页面仅展示游戏，如需下载请支持正版！</p>
+    <p>版权所有 &copy; 2023 XXX游戏网站</p>
+    <p>JavaScript期末大作业</p>
+    <p>面灵气酱</p>
+  </footer>
+
+<table id="float" width="81" cellspacing="0">
+  <tr>
+    <td><img src="images/ra_01.png" width="81" height="12" /></td>
+  </tr>
+  <tr>
+    <td align="center" background="images/ra_03.gif">
+	  <table width="100%" border="0">
+        <tr>
+          <td height="65" align="center" valign="top">
+		    <a href="login.html">
+			  <img src="images/login.png" width="59" height="63" border="0"/>
+			</a>
+		  </td>
+        </tr>
+        <tr>
+          <td height="15" align="center" valign="top"></td>
+        </tr>
+        <tr>
+          <td height="85" align="center" valign="top">
+			   <a href="">
+		    <img src="images/totop.png" width="59" height="81" border="0"/>
+			</a>
+		  </td>
+        </tr>
+      </table>
+	</td>
+  </tr>
+  <tr>
+    <td><img src="images/ra_02.png" width="81" height="11" /></td>
+  </tr>
+</table>
+
+<script type="text/javascript" src="js/float.js"></script>
+</body>
