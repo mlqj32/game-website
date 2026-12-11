@@ -450,3 +450,86 @@ z-index:25;
 
 
  
+/* Responsive layout: content is centered; backgrounds and footer span the viewport. */
+*, *::before, *::after { box-sizing: border-box; }
+body { min-width: 0; min-height: 100vh; }
+.top_box, .w_1200 { width: min(94%, 1600px); max-width: 1600px; margin-inline: auto; }
+table.top_box { table-layout: fixed; }
+.top_box table { max-width: 100%; }
+.top_box img { max-width: 100%; object-fit: contain; }
+#tabs { width: 100%; height: auto; aspect-ratio: 5/2; float: none; border: 0; background: #161a22; }
+#tabs a { height: 100%; }
+#tabs img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.search-container { width: min(100%,480px); margin: 20px auto; }
+.search-input { min-width: 0; width: 0; }
+.search-button { flex-shrink: 0; }
+.footer { width: 100%; margin-top: 24px; padding: 24px; }
+#kind { width: 73%; height: auto; min-height: 140px; padding-right: 24px; }
+.kind,.sibkind { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); }
+.kind li,.adv { float: none; width: auto; }
+.adv li { padding-left: 8px; }
+.top_box > ul { padding-left: 18px; }
+.game-recommendations > tbody > tr > td:nth-child(2) { width: 73%; padding-right: 20px; }
+.game-recommendations > tbody > tr > td:first-child { width: 0; }
+.game-recommendations img { width: 100%; height: auto; aspect-ratio: 16/10; object-fit: cover; border-radius: 8px; }
+.game-recommendations img[src="game/1.jpg"] { aspect-ratio: 4/5; }
+.scroll,.scroll li { width: auto; }
+#demo { width: min(94%,1600px) !important; height: auto !important; margin-block: 20px; }
+#demo table { table-layout: fixed; }
+#demo img { width: 210px; height: 138px; max-width: none; object-fit: cover; border-radius: 6px; }
+#float { position: fixed !important; left: auto !important; top: auto !important; bottom: 24px; right: 12px; }
+@media(max-width:900px) {
+ .top_box,.w_1200 { width: calc(100% - 24px); }
+ .i01w { height: auto; letter-spacing: 0; }
+ .i01w a:link,.i01w a:visited { font-size: 13px; white-space: nowrap; }
+ .top_box td[style*="padding-left"] { padding-left: 4px !important; }
+ .top_box td[style*="padding-right"] { padding-right: 4px !important; }
+ #kind { width: 100%; min-height: 0; padding: 0 0 16px; }
+ .kind li { font-size: 15px; }
+ .adv li { height: auto; line-height: 1.8; }
+ div.top_box { padding-bottom: 20px; }
+ .game-recommendations > tbody > tr { display: block; }
+ .game-recommendations > tbody > tr > td { display: block; width: 100% !important; padding: 0 !important; }
+ .game-recommendations img { aspect-ratio: 4/3; }
+ .game-recommendations img[src="game/1.jpg"] { aspect-ratio: 4/5; }
+ .game-recommendations td[style*="font-size"] { font-size: 14px !important; height: auto; padding-block: 6px; }
+ .game-recommendations .scroll { width: 100%; }
+ .game-recommendations table { table-layout: fixed; }
+ #float { display: none; }
+ #demo { width: calc(100% - 24px) !important; }
+ #demo img { width: 180px; height: 118px; }
+}
+
+#tabs { max-height: 480px; }
+.top_box table { table-layout: fixed; }
+
+.i01w table { table-layout: auto; }
+.i01w td:has(> img) { width: 1px; }
+@media(max-width:900px) {
+ #kind { float: none; }
+ .hot { clear: both; margin-top: 0; }
+ .i01w a:link,.i01w a:visited { font-size: 12px; }
+ .top_box > tbody > tr:first-child > td:has(> img[src="images/ball.png"]) { height: 70px; }
+ .top_box img[src="images/ball.png"] { display: block; width: 100%; height: auto; }
+}
+
+#demo table { width: max-content; max-width: none; table-layout: auto; }
+#demo td td { width: 224px; min-width: 224px; vertical-align: top; }
+#demo .title,#demo .content { float: none; height: auto; width: 210px; line-height: 1.6; }
+#demo img { display: block; }
+@media(max-width:900px) {
+ .game-recommendations > tbody > tr > td:nth-child(2) > table:nth-of-type(2) > tbody > tr { display: grid; grid-template-columns: 1fr; }
+ .game-recommendations > tbody > tr > td:nth-child(2) > table:nth-of-type(2) > tbody > tr > td { width: 100%; }
+ .game-recommendations img[src="game/1.jpg"] { aspect-ratio: 16/9; }
+ #demo td td { width: 194px; min-width: 194px; }
+ #demo .title,#demo .content { width: 180px; }
+}
+
+.game-recommendations > tbody > tr > td:last-child { width: 0; }
+.game-recommendations > tbody > tr > td:nth-child(3) { width: 27%; }
+.game-recommendations table[style*="margin-left:5%"] { margin-left: 0 !important; width: 100%; }
+ul.tabs { display: flex; justify-content: flex-end; margin: 0; }
+ul.tabs li { float: none; flex: 0 0 50px; }
+.tab_content td:first-child { width: 45px; }
+.scroll li { margin-left: 16px; width: calc(100% - 16px); white-space: nowrap; text-overflow: ellipsis; overflow: hidden; }
+@media(max-width:900px) { .game-recommendations > tbody > tr > td:nth-child(3) { width: 100%; } }
