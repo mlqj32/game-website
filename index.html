@@ -1,6 +1,7 @@
-<!DOCTYPE>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="zh-CN">
 <head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
     <meta charset="UTF-8">
 <title>XXX游戏网站</title>
 	<!--引入CSS、JS文件-->
@@ -17,7 +18,7 @@
 	});
 	function autoScroll(){   
 		$(".scroll").find(".list").animate({   //自定义动画效果
-	 		marginTop : "-25px"   
+	 		marginTop : "-30px"   
 		},500,function(){   
 			$(this).css({"margin-top" : "0px"}).find("li:first").appendTo(this);   //把列表第一行内容移动到列表最后
 		})   
@@ -43,7 +44,7 @@
 <body>
 <table class="top_box" width="1206" border="0" cellspacing="0" cellpadding="0" bgcolor="#ffffff">
   <tr>
-    <td width="860" height="98" style="cursor: pointer"><img src="images/ball.png"></td>	
+    <td colspan="6" height="98" style="cursor: pointer"><img src="images/ball.png"></td>	
   </tr>
   <tr>
 	  <td colspan="6" height="1" bgcolor="#e5e5e5"></td>
@@ -78,43 +79,43 @@ function showadv(par,par2){
         <td><div class="i01w">
             <table cellspacing="0" cellpadding="0" width="100%" border="0">
               <tr>
-                <td width="166" height="42" align="center" id="a0bg">
+                <td height="42" align="center" id="a0bg">
 					<span id="a0color" onMouseOver="showadv('a0','a0bg')">
 						<a href=''>首页</a>
 					</span>
 				</td>
-                <td width="1"><img src="images/i14.gif" width="1" height="25" /></td>
-                <td id="a1bg" align="center" width="166">
+                <td><img src="images/i14.gif" width="1" height="25" /></td>
+                <td id="a1bg" align="center">
 					<span id="a1color" onMouseOver="showadv('a1','a1bg')">
 						<a href="part1.html">动作</a>
 					</span>
 				</td>
-                <td width="1"><img src="images/i14.gif" width="1" height="25" /></td>
-                <td id="a2bg" align="center" width="166">
+                <td><img src="images/i14.gif" width="1" height="25" /></td>
+                <td id="a2bg" align="center">
 					<span id="a2color" onMouseOver="showadv('a2','a2bg')">
 						<a href="part2.html">冒险</a>
 					</span>
 				</td>
-                <td width="1"><img src="images/i14.gif" width="1" height="25" /></td>
-                <td id="a3bg" align="center" width="166">
+                <td><img src="images/i14.gif" width="1" height="25" /></td>
+                <td id="a3bg" align="center">
 					<span id="a3color" onMouseOver="showadv('a3','a3bg')">
 						<a href="part3.html">角色扮演</a>
 					</span>
 				</td>
-                <td width="1"><img src="images/i14.gif" width="1" height="25" /></td>
-                <td id="a4bg" align="center" width="166">
+                <td><img src="images/i14.gif" width="1" height="25" /></td>
+                <td id="a4bg" align="center">
 					<span id="a4color" onMouseOver="showadv('a4','a4bg')">
 						<a href="part4.html">策略</a>
 					</span>
 				</td>
-                <td width="1"><img src="images/i14.gif" width="1" height="25" /></td>
-				<td id="a5bg" align="center" width="166">
+                <td><img src="images/i14.gif" width="1" height="25" /></td>
+				<td id="a5bg" align="center">
 					<span id="a5color" onMouseOver="showadv('a5','a5bg')">
 						<a href="part5.html">模拟</a>
 					</span>
 				</td>
-                <td width="1"><img src="images/i14.gif" width="1" height="25" /></td>
-                <td id="a6bg" align="center" width="166">
+                <td><img src="images/i14.gif" width="1" height="25" /></td>
+                <td id="a6bg" align="center">
 					<span id="a6color" onMouseOver="showadv('a6','a6bg')">
 						<a href="part6.html">竞速</a>
 					</span>
@@ -216,12 +217,12 @@ function showadv(par,par2){
 <div class="top_box">
 	<div id="kind">
 		<ul class="kind">
-			<li onMouseOver="showadv('a1')"><a href="">推荐</a></li>
-			<li onMouseOver="showadv('a2')"><a href="">游戏语言</a></li>
-			<li onMouseOver="showadv('a3')"><a href="">浏览分类</a></li>
+			<li ><a href="">推荐</a></li>
+			<li ><a href="">游戏语言</a></li>
+			<li ><a href="">浏览分类</a></li>
 		</ul>
 		<div class="sibkind">
-		<div id="a1">
+		<div class="kind-group">
 			<ul class="adv">
 				<li><a href="">在线合作</a></li>
 				<li><a href="">第一人称射击</a></li>
@@ -231,14 +232,14 @@ function showadv(par,par2){
 				<li><a href="">其他</a></li>
 			</ul>
 		</div>
-		<div id="a2">
+		<div class="kind-group">
 			<ul class="adv">
 				<li><a href="">中文</a></li>
 				<li><a href="">英文</a></li>
 				<li><a href="">其他</a></li>
 			</ul>
 		</div>
-		<div id="a3">
+		<div class="kind-group">
 			<ul class="adv">
 				<li><a href="">热门游戏</a></li>
 				<li><a href="">全新游戏</a></li>
@@ -259,10 +260,10 @@ function showadv(par,par2){
 	</ul>
 </div>
 
-<table class="top_box" width="1206" border="0" cellpadding="0" cellspacing="0" bgcolor="#ffffff">
+<table class="top_box game-recommendations" width="1206" border="0" cellpadding="0" cellspacing="0" bgcolor="#ffffff">
   <tr>
 	<td>&nbsp;</td>
-    <td width="920" valign="top">
+    <td valign="top">
 	<!--游戏推荐-->
 	  <table width="100%" height="50" border="0" style="margin-left:0;">
 	    <tr>
@@ -330,7 +331,7 @@ function showadv(par,par2){
 	</tr>
 	</table>
 	</td>
-	<td width="270" valign="top">
+	<td valign="top">
 	<!--游戏排行 -->
 <table width="100%" border="0" cellpadding="0" cellspacing="0" style="margin-top:0px;margin-left:5%;">
 	<tr>
@@ -353,8 +354,8 @@ function showadv(par,par2){
     
 	for(var i=0; i<nameArr.length; i++){
 		document.write('<tr height="43">');
-		document.write('<td width="26" align="center" class="f_td">'+(num++)+'</td>');//输出游戏排名
-		document.write('<td width="75" align="left" class="f_td"><a href="">'+nameArr[i]+'</td>');//输出游戏名称
+		document.write('<td align="center" class="f_td">'+(num++)+'</td>');//输出游戏排名
+		document.write('<td align="left" class="f_td"><a href="">'+nameArr[i]+'</td>');//输出游戏名称
 
 	}
 </script>
@@ -370,8 +371,8 @@ function showadv(par,par2){
 	
 	for(var i=0; i<nameArr.length; i++){
 		document.write('<tr height="43">');
-		document.write('<td width="26" align="center" class="f_td">'+(num++)+'</td>');//输出游戏排名
-		document.write('<td width="75" align="left" class="f_td"><a href="">'+nameArr[i]+'</td>');//输出游戏名称
+		document.write('<td align="center" class="f_td">'+(num++)+'</td>');//输出游戏排名
+		document.write('<td align="left" class="f_td"><a href="">'+nameArr[i]+'</td>');//输出游戏名称
 	}
 </script>
 </table>
@@ -398,37 +399,37 @@ function showadv(par,par2){
     <tr>
       <td id="demo1"><table cellpadding="0" cellspacing="0">
         <tr>
-          <td width="191" height="200" style="padding-right:10px">
+          <td height="200" style="padding-right:10px">
 			  <a href="" >
 				  <img src="game/6.jpg" width="191" height="200" border="0" />
 			  </a>
 			  <div class="title"><a href="">植物大战僵尸</a></div>
 			  <div class="content">经典塔防游戏</div></td>
-          <td width="191" height="200" style="padding-right:10px">
+          <td height="200" style="padding-right:10px">
 			  <a href="" >
 				  <img src="game/7.jpg" width="191" height="200" border="0" />
 			  </a>
 			  <div class="title"><a href="" >东方幕华祭</a></div>
 			  <div class="content">经典STG同人游戏</div></td>
-          <td width="191" height="200" style="padding-right:10px">
+          <td height="200" style="padding-right:10px">
 			  <a href="" >
 				  <img src="game/8.jpg" width="191" height="200" border="0" />
 			  </a>
 			  <div class="title"><a href="">World of Goo</a></div>
 			  <div class="content">基于物理的益智/建筑游戏</div></td>
-          <td width="191" height="200" style="padding-right:10px">
+          <td height="200" style="padding-right:10px">
 			  <a href="" >
 				  <img src="game/9.jpg" width="191" height="200" border="0" />
 			  </a>
 			  <div class="title"><a href="">雀魂麻将</a></div>
 			  <div class="content">免费畅玩的二次元麻将游戏</div></td>
-          <td width="191" height="200" style="padding-right:10px">
+          <td height="200" style="padding-right:10px">
 			  <a href="" >
 				  <img src="game/10.jpg" width="191" height="200" border="0" />
 			  </a>
 			  <div class="title"><a href="">奥日与黑暗森林</a></div>
 			  <div class="content">最佳类银河战士恶魔城游戏</div></td>
-		  <td width="191" height="200" style="padding-right:10px">
+		  <td height="200" style="padding-right:10px">
 			  <a href="" >
 				  <img src="game/11.jpg" width="191" height="200" border="0" />
 			  </a>
